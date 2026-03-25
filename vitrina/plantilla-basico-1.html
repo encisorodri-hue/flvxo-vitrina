@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Mi Cumpleaños! | Invitación Digital FLVXO</title>
+    <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #ffcf00; /* Amarillo vibrante */
+            color: #333;
+            text-align: center;
+            overflow-x: hidden;
+        }
+
+        /* Contenedor tipo Celular */
+        .invitacion-container {
+            max-width: 450px;
+            margin: 0 auto;
+            background: white;
+            min-height: 100vh;
+            box-shadow: 0 0 50px rgba(0,0,0,0.2);
+            position: relative;
+            padding-bottom: 50px;
+        }
+
+        .hero-section {
+            background: #e63946; /* Rojo superhéroe */
+            padding: 60px 20px;
+            color: white;
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 0% 100%);
+        }
+
+        h1 {
+            font-family: 'Luckiest Guy', cursive;
+            font-size: 3.5rem;
+            margin: 0;
+            letter-spacing: 2px;
+            text-shadow: 3px 3px 0px #1d3557;
+        }
+
+        .edad-circulo {
+            width: 80px;
+            height: 80px;
+            background: #1d3557;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: -40px auto 20px;
+            font-size: 2rem;
+            font-weight: bold;
+            color: white;
+            border: 5px solid white;
+            position: relative;
+            z-index: 10;
+        }
+
+        .detalles {
+            padding: 40px 20px;
+        }
+
+        .dato {
+            margin-bottom: 30px;
+        }
+
+        .dato h2 {
+            color: #e63946;
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        .dato p {
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin: 0;
+        }
+
+        .btn-gps {
+            background: #1d3557;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            display: inline-block;
+            font-weight: bold;
+            margin-top: 20px;
+            box-shadow: 0 5px 15px rgba(29, 53, 87, 0.4);
+        }
+
+        footer {
+            margin-top: 40px;
+            font-size: 0.8rem;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="invitacion-container">
+        <div class="hero-section" data-aos="zoom-in">
+            <p style="font-weight: bold; text-transform: uppercase;">¡Estás invitado al cumple de!</p>
+            <h1>TIAGO</h1>
+        </div>
+
+        <div class="edad-circulo" data-aos="bounce-in">
+            5
+        </div>
+
+        <div class="detalles">
+            <div class="dato" data-aos="fade-up">
+                <h2>¿Cuándo?</h2>
+                <p>Sábado, 15 de Mayo</p>
+                <p>4:00 PM</p>
+            </div>
+
+            <div class="dato" data-aos="fade-up" data-aos-delay="100">
+                <h2>¿Dónde?</h2>
+                <p>Local Mis Amiguitos</p>
+                <p>Calle Central 123, Iquitos</p>
+            </div>
+
+            <a href="https://maps.google.com" class="btn-gps" data-aos="fade-up" data-aos-delay="200">
+                📍 VER UBICACIÓN
+            </a>
+            <a href="https://wa.me/51900000000?text=¡Hola!%20Confirmo%20mi%20asistencia%20al%20cumpleaños%20de%20Tiago%20🦖" 
+               class="btn-gps" 
+               style="background: #25d366; margin-top: 10px; box-shadow: 0 5px 15px rgba(37, 211, 102, 0.4);">
+            ✅ CONFIRMAR ASISTENCIA
+         </a>
+        </div>
+
+        <footer>
+            Creado con magia por FLVXO
+        </footer>
+    </div>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script> AOS.init(); </script>
+</body>
+</html>

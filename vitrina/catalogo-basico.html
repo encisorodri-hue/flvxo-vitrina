@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo Básico | FLVXO</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #0f172a;
+            color: white;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .header-catalogo {
+            text-align: center;
+            padding: 40px 0;
+        }
+
+        .header-catalogo h1 {
+            color: #38bdf8;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .btn-atras {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: #38bdf8;
+            text-decoration: none;
+            border: 1px solid #38bdf8;
+            padding: 5px 15px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+        }
+
+        /* Contenedor de las tarjetas */
+        .grid-disenos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Tarjeta de cada diseño */
+        .card-diseno {
+            background: #1e293b;
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid #334155;
+            transition: 0.3s;
+            text-align: center;
+        }
+
+        .card-diseno:hover {
+            transform: translateY(-10px);
+            border-color: #38bdf8;
+            box-shadow: 0 10px 30px rgba(56, 189, 248, 0.2);
+        }
+
+        .img-placeholder {
+            width: 100%;
+            height: 200px;
+            background: #0f172a;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #334155;
+            font-weight: bold;
+        }
+
+        .info-card {
+            padding: 20px;
+        }
+
+        .info-card h3 {
+            margin: 0 0 10px 0;
+            font-size: 1.2rem;
+        }
+
+        .btn-demo {
+            display: block;
+            background: #38bdf8;
+            color: #0f172a;
+            text-decoration: none;
+            padding: 10px;
+            border-radius: 10px;
+            font-weight: bold;
+            margin-top: 15px;
+            transition: 0.3s;
+        }
+
+        .btn-demo:hover {
+            background: #0ea5e9;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-catalogo" data-aos="fade-down">
+        <a href="ejemplos.html" class="btn-atras">← Volver a Planes</a>
+        <h1>Diseños Básicos</h1>
+        <p>Invitaciones elegantes, rápidas y económicas (S/ 25)</p>
+    </div>
+
+    <div class="grid-disenos">
+        
+        <div class="card-diseno" data-aos="zoom-in">
+            <div class="img-placeholder">DISEÑO 1 - INFANTIL</div>
+            <div class="info-card">
+                <h3>Cumpleaños Niños</h3>
+                <p>Temática divertida con colores vivos.</p>
+               <a href="plantilla-basico-1.html" class="btn-demo">Ver Plantilla</a>
+            </div>
+        </div>
+
+        <div class="card-diseno" data-aos="zoom-in" data-aos-delay="100">
+            <div class="img-placeholder">DISEÑO 2 - ELEGANTE</div>
+            <div class="info-card">
+                <h3>Cumpleaños Minimalista</h3>
+                <p>Diseño sobrio para adultos o jóvenes.</p>
+                <a href="#" class="btn-demo">Ver Plantilla</a>
+            </div>
+        </div>
+
+        <div class="card-diseno" data-aos="zoom-in" data-aos-delay="200">
+            <div class="img-placeholder">DISEÑO 3 - BABY SHOWER</div>
+            <div class="info-card">
+                <h3>Baby Shower</h3>
+                <p>Tonos pasteles y detalles tiernos.</p>
+                <a href="#" class="btn-demo">Ver Plantilla</a>
+            </div>
+        </div>
+
+        <div class="card-diseno" data-aos="zoom-in" data-aos-delay="300">
+            <div class="img-placeholder">DISEÑO 4 - GRADUACIÓN</div>
+            <div class="info-card">
+                <h3>Graduaciones</h3>
+                <p>Estilo académico y solemne.</p>
+                <a href="#" class="btn-demo">Ver Plantilla</a>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script> AOS.init(); </script>
+</body>
+</html>
